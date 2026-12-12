@@ -1,0 +1,4 @@
+numpy>=1.26.0
+rasterio>=1.4.0
+scikit-learn>=1.5.0
+pillow>=10.0.0
